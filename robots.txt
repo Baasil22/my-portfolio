@@ -1,0 +1,8 @@
+# Robots.txt for mohammedbaasilmuneer.site
+
+User-agent: *
+Allow: /
+Disallow: /Mohammed_Baasil_Muneer_Resume.pdf
+
+# Sitemap location
+Sitemap: https://mohammedbaasilmuneer.site/sitemap.xml
